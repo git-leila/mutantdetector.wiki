@@ -1,4 +1,4 @@
-# Welcome to the **mutantdetector ** wiki!
+# Welcome to the mutantdetector wiki!
 API REST: (JAVA + Maven + IDE: Sprigboot)
 ### Estructura del proyecto:
 
